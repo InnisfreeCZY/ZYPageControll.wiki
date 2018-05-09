@@ -1,7 +1,7 @@
 Welcome to the ZYPageControll wiki!
 //数组里面是图片的名称
 
- NSArray *imageNames = @[@"1",@"2",@"3",@"4"];
+    NSArray *imageNames = @[@"1",@"2",@"3",@"4"];
 
     ZYScrollView *scrollView = [[ZYScrollView alloc] initWithFrame:self.view.bounds];
 
@@ -31,11 +31,13 @@ Welcome to the ZYPageControll wiki!
 /**
  小白点大小 默认是15.0
  */
+
 @property (nonatomic,assign) CGFloat size;
 
 /**
  小白点是否显示数字,默认显示数字  设置数字颜色只有在YES情况下才有效果
  */
+
 @property (nonatomic,assign) BOOL displayNumber;
 
 /**
